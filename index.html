@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#090b0c"><title>Golden Football</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <section id="menu" class="screen">
+    <div class="hero"></div><div class="shade"></div>
+    <header><div class="brand"><span>GOLDEN</span><b>FOOTBALL</b><small>THE BEAUTIFUL GAME</small></div><div class="version">MOBILE EDITION</div></header>
+    <div class="menu-content"><div class="eyebrow">A NOVA ERA DO FUTEBOL</div><h1>SEU JOGO.<br><em>SUA HISTÓRIA.</em></h1>
+      <p>Entre em campo. Construa seu time. Faça história.</p>
+      <button id="playBtn" class="gold big">▶ &nbsp; JOGAR PARTIDA</button>
+      <div class="menu-grid">
+        <button id="teamBtn" class="glass">♟ MEU TIME</button><button id="settingsBtn" class="glass">⚙ CONFIGURAÇÕES</button>
+      </div>
+    </div>
+    <footer>GOLDEN FOOTBALL <span>•</span> PROTÓTIPO JOGÁVEL</footer>
+  </section>
+  <section id="game" class="screen hidden">
+    <div id="stage"></div>
+    <div class="hud"><div class="score"><small>EXIBIÇÃO • ESTÁDIO GOLDEN</small><strong id="score">GOLD 0 — 0 BLUE</strong></div><div class="clock" id="clock">00:00</div></div>
+    <div class="player-label" id="playerLabel">CAMISA 10 • VOCÊ</div>
+    <div id="toast" class="toast"></div>
+    <div id="celebrate" class="celebrate hidden"><small>GOL!</small><h2 id="goalTitle">ABRINDO O PLACAR!</h2><p id="goalText">A torcida vai à loucura!</p><button class="gold" id="celebrateBtn">COMEMORAR ⚽</button></div>
+    <div class="controls">
+      <div class="left-controls"><div id="stick" class="stick"><div id="nub"></div></div><span>MOVER</span></div>
+      <div class="right-controls"><button id="switchBtn" class="control small">TROCAR</button><button id="tackleBtn" class="control">DESARME</button><button id="passBtn" class="control">PASSE</button><button id="shootBtn" class="control shoot">CHUTE</button><button id="sprintBtn" class="control sprint">CORRER</button></div>
+    </div>
+    <button id="pauseBtn" class="pause">Ⅱ</button>
+    <div id="pausePanel" class="modal hidden"><div class="panel"><h2>PARTIDA PAUSADA</h2><button id="resumeBtn" class="gold">CONTINUAR</button><button id="quitBtn" class="glass">SAIR PARA O MENU</button></div></div>
+  </section>
+  <section id="team" class="screen hidden"><div class="subhead"><button class="back" data-back>←</button><div class="brand"><span>GOLDEN</span><b>MEU TIME</b></div></div><div class="panel team-panel"><div class="eyebrow">ELENCO PRINCIPAL</div><h2>GOLDEN FC</h2><div class="formation">4 — 3 — 3</div><div class="pitch-mini"><div class="player p1">10<br><small>NEY</small></div><div class="player p2">9</div><div class="player p3">7</div><div class="player p4">8</div><div class="player p5">5</div><div class="player p6">6</div><div class="player p7">3</div><div class="player p8">4</div><div class="player p9">2</div><div class="player p10">11</div><div class="player p11">1</div></div><p class="muted">Escalação demonstrativa • jogadores podem ser substituídos nas próximas versões.</p><button class="gold" id="teamPlay">JOGAR COM ESTE TIME</button></div></section>
+  <section id="settings" class="screen hidden"><div class="subhead"><button class="back" data-back>←</button><div class="brand"><span>GOLDEN</span><b>CONFIGURAÇÕES</b></div></div><div class="panel settings-panel"><h2>GRÁFICOS</h2><label>Qualidade visual<select id="quality"><option value="low">Baixo • melhor desempenho</option><option value="medium" selected>Médio</option><option value="high">Alto</option></select></label><label>Volume da música<input id="volume" type="range" min="0" max="100" value="35"></label><p class="muted">O modo alto usa mais bateria e pode reduzir a fluidez em celulares básicos.</p><button class="gold" data-back>APLICAR</button></div></section>
+</div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module" src="game.js"></script>
+</body></html>

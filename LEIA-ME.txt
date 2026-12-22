@@ -1,0 +1,22 @@
+GOLDEN FOOTBALL — Protótipo Android/Web
+
+COMO ABRIR
+1. Extraia golden-football.zip.
+2. Para testar no computador, entre na pasta e rode um servidor local:
+   python -m http.server 8000
+   Depois abra http://localhost:8000
+3. No Android, publique a pasta em um serviço de hospedagem estática HTTPS (ex.: GitHub Pages ou Netlify) e abra o endereço no Chrome. O GLB e o módulo Three.js são carregados pelo navegador.
+   Abrir index.html diretamente como arquivo pode bloquear os módulos e o carregamento do modelo.
+
+CONTROLES
+- Celular: joystick esquerdo para mover; botões PASSE, CHUTE, DESARME e CORRER.
+- Computador: WASD ou setas; botões na tela para ações.
+- Toque em COMEMORAR após o gol para voltar à partida.
+- Menu: Meu Time e Configurações.
+
+ARQUIVOS INTEGRADOS
+- assets/neymar-menu.jpg: imagem enviada para o menu.
+- assets/barcelona-rising-star.glb: modelo 3D enviado, carregado no jogador controlado.
+
+LIMITES DESTA VERSÃO
+Este é um protótipo jogável inicial, não um jogo AAA completo. Possui campo 3D, times simplificados, bola com física básica, gols, placar, câmera, controles touch, menu e configurações. Ainda não inclui partidas completas de 11 contra 11 com IA avançada, mercado funcional, narração gravada, música licenciada, cenas cinematográficas de vestiário/entrada, animações mocap ou todos os sistemas de um eFootball de PS5. A narração/sons não foram incluídos nesta versão. É necessário internet para carregar Three.js via CDN.
